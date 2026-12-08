@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Vinted Schede",
+  "version": "1.0.0",
+  "description": "Raccoglitore di schede articolo (testi + foto) per ripubblicare velocemente su Vinted.",
+  "permissions": ["storage", "unlimitedStorage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.vinted.it/*",
+        "*://*.vinted.com/*",
+        "*://*.vinted.fr/*",
+        "*://*.vinted.de/*",
+        "*://*.vinted.es/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
