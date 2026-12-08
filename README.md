@@ -1,5 +1,37 @@
 # Vinted Schede
 
+Browser extension for **Brave** (Manifest V3) designed to manage a collection of item cards (text, attributes, and photos) and speed up listing creation and relisting workflows on Vinted.
+
+## Key Features
+
+- **Item Card Manager**: create, search, edit, and delete item cards with title, description, category, brand, size, condition, color, material, price, optional minimum price, parcel size, and personal notes.
+- **Photo Management**: add multiple images, remove photos, set the cover image, and reorder via drag-and-drop or arrow buttons, with automatic local resizing and compression.
+- **Listing Linking**: on profile/listing pages (`/member/`), displays badges and controls on item cards to link or quickly open the associated card.
+- **Form Filling & Relisting**: supports filling out the sell form as well as single and batch relisting workflows with automatic selection based on view and favorite thresholds, plus options to keep, lower, or raise the price by a percentage.
+- **Local Backup**: export and import cards in JSON format (`chrome.storage.local` / `unlimitedStorage`).
+
+## Project Structure
+
+- `manifest.json` — Manifest V3 configuration, storage permissions, and content script matching for Vinted domains.
+- `content.js` — Shadow DOM UI, card management, form filling, relisting, and backup/import logic.
+- `content.css` — Styles for controls injected onto item cards.
+
+## Installation on Brave (Developer Mode)
+
+1. Download or clone the repository into a folder on your computer.
+2. Open Brave and go to `brave://extensions`.
+3. Enable **Developer mode** in the top-right corner.
+4. Click **Load unpacked** and select the project folder.
+
+## Notes
+
+- Card data and images are stored locally in the browser via `chrome.storage.local`.
+- Automation interacts directly with Vinted's web interface, which may change over time.
+---
+
+
+# Vinted Schede
+
 Estensione per **Brave** (Manifest V3) pensata per gestire un raccoglitore di schede articolo (testi, attributi e foto) e velocizzare la compilazione e la ripubblicazione degli annunci su Vinted.
 
 ## Funzionalità principali
